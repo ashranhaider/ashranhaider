@@ -265,6 +265,114 @@ var Ashran = new
 
 </div>
 
+## 💼 Professional Experience
+
+---
+
+### 🟢 **2024 – 2025 | Volunteer Technical Mentor & Cloud Consultant**  
+#### *Seneca Polytechnic • Toronto, Canada (Volunteer)*  
+
+- Mentored students in **.NET Core, C#, SQL Server, MySQL, React, Angular**  
+- Guided deployments on **Azure** and **AWS**, including VMs, networking, storage & app hosting  
+- Helped troubleshoot CI/CD pipelines using **Azure DevOps** & **GitHub Actions**  
+- Supported architectural diagrams, cloud governance, and DevOps best practices  
+
+**Tech:**  
+![.NET](https://img.shields.io/badge/.NET-512BD4?logo=dotnet&logoColor=white&style=flat)
+![C#](https://img.shields.io/badge/C%23-239120?logo=csharp&logoColor=white&style=flat)
+![SQL Server](https://img.shields.io/badge/SQL%20Server-CC2927?logo=microsoftsqlserver&logoColor=white&style=flat)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?logo=mysql&logoColor=white&style=flat)
+![Azure](https://img.shields.io/badge/Azure-0078D4?logo=azure-devops&logoColor=white&style=flat)
+![AWS](https://img.shields.io/badge/AWS-FF9900?logo=amazonaws&logoColor=white&style=flat)
+![React](https://img.shields.io/badge/React-61DAFB?logo=react&logoColor=black&style=flat)
+![Angular](https://img.shields.io/badge/Angular-DD0031?logo=angular&logoColor=white&style=flat)
+
+---
+
+### 🔵 **Mar 2023 – Dec 2023 | Full Stack Developer**  
+#### *Contour Pvt. Ltd. (Constellation Software Inc.) • Islamabad, Pakistan*  
+
+- Built and optimized enterprise **.NET Core APIs** & SQL queries  
+- Developed front-end modules in **React** and improved UI consistency  
+- Containerized apps using **Docker** and deployed via **Azure DevOps**  
+- Implemented **xUnit** tests, raising quality & reliability  
+
+**Tech:**  
+![.NET](https://img.shields.io/badge/.NET-512BD4?logo=dotnet&logoColor=white&style=flat)
+![C#](https://img.shields.io/badge/C%23-239120?logo=csharp&logoColor=white&style=flat)
+![EF Core](https://img.shields.io/badge/EF%20Core-512BD4?style=flat)
+![SQL Server](https://img.shields.io/badge/SQL%20Server-CC2927?logo=microsoftsqlserver&logoColor=white&style=flat)
+![React](https://img.shields.io/badge/React-61DAFB?logo=react&logoColor=black&style=flat)
+![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white&style=flat)
+![Azure DevOps](https://img.shields.io/badge/Azure%20DevOps-0078D7?logo=azuredevops&logoColor=white&style=flat)
+![xUnit](https://img.shields.io/badge/xUnit-5A2A82?style=flat)
+
+---
+
+### 🟠 **Aug 2021 – Mar 2023 | Full Stack Developer**  
+#### *DPL • Islamabad, Pakistan*  
+
+- Built scalable REST APIs using **.NET 6**, **C#**, **EF Core** under Clean Architecture  
+- Developed UI components in **Angular** & **Material UI**  
+- Implemented **JWT authentication** & secure role-based authorization  
+- Mentored team members, promoted SOLID principles & modern design patterns  
+
+**Tech:**  
+![.NET 6](https://img.shields.io/badge/.NET%206-512BD4?logo=dotnet&logoColor=white&style=flat)
+![C#](https://img.shields.io/badge/C%23-239120?logo=csharp&logoColor=white&style=flat)
+![EF Core](https://img.shields.io/badge/EF%20Core-512BD4?style=flat)
+![Angular](https://img.shields.io/badge/Angular-DD0031?logo=angular&logoColor=white&style=flat)
+![Material UI](https://img.shields.io/badge/MUI-007FFF?logo=mui&logoColor=white&style=flat)
+![SQL Server](https://img.shields.io/badge/SQL%20Server-CC2927?logo=microsoftsqlserver&logoColor=white&style=flat)
+![Oracle](https://img.shields.io/badge/Oracle-F80000?logo=oracle&logoColor=white&style=flat)
+![JWT](https://img.shields.io/badge/JWT-000000?logo=jsonwebtokens&logoColor=white&style=flat)
+![Azure](https://img.shields.io/badge/Azure-0078D4?logo=microsoftazure&logoColor=white&style=flat)
+![Azure DevOps](https://img.shields.io/badge/Azure%20DevOps-0078D7?logo=azuredevops&logoColor=white&style=flat)
+
+---
+
+### 🔴 **Apr 2019 – Mar 2021 | Full Stack Developer**  
+#### *DPL • Islamabad, Pakistan*  
+
+- Developed healthcare & fintech modules using **ASP.NET Core**, **Razor Pages**, **Angular**  
+- Built microservices aligned with **Domain-Driven Design**  
+- Hosted workloads on **AWS (EC2, RDS, S3)**  
+- Participated in requirement analysis, code reviews & CI/CD  
+
+**Tech:**  
+![ASP.NET Core](https://img.shields.io/badge/ASP.NET%20Core-512BD4?logo=dotnet&logoColor=white&style=flat)
+![Angular](https://img.shields.io/badge/Angular-DD0031?logo=angular&logoColor=white&style=flat)
+![SQL Server](https://img.shields.io/badge/SQL%20Server-CC2927?logo=microsoftsqlserver&logoColor=white&style=flat)
+![AWS](https://img.shields.io/badge/AWS-FF9900?logo=amazonaws&logoColor=white&style=flat)
+![Razor Pages](https://img.shields.io/badge/Razor%20Pages-512BD4?style=flat)
+![DDD](https://img.shields.io/badge/DDD-1F1F1F?style=flat)
+
+---
+
+### 🟣 **Feb 2018 – Apr 2019 | ASP.NET Developer**  
+#### *Fincon Services • Islamabad, Pakistan*  
+
+- Built MVC workflow apps, improved reporting & UI/UX  
+- Resolved deployment issues and improved system stability  
+
+**Tech:**  
+![ASP.NET MVC](https://img.shields.io/badge/ASP.NET%20MVC-512BD4?logo=dotnet&logoColor=white&style=flat)
+![C#](https://img.shields.io/badge/C%23-239120?logo=csharp&logoColor=white&style=flat)
+![SQL Server](https://img.shields.io/badge/SQL%20Server-CC2927?logo=microsoftsqlserver&logoColor=white&style=flat)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?logo=mysql&logoColor=white&style=flat)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?logo=mongodb&logoColor=white&style=flat)
+
+---
+
+### 🟤 **Feb 2017 – Oct 2017 | ASP.NET Developer**  
+#### *COMSATS IT Center • Islamabad, Pakistan*  
+
+- Developed academic modules & carried out DB optimizations  
+
+**Tech:**  
+![ASP.NET MVC](https://img.shields.io/badge/ASP.NET%20MVC-512BD4?logo=dotnet&logoColor=white&style=flat)
+![C#](https://img.shields.io/badge/C%23-239120?logo=csharp&logoColor=white&style=flat)
+![SQL Server](https://img.shields.io/badge/SQL%20Server-CC2927?logo=microsoftsqlserver&logoColor=white&style=flat)
 
 
 ## 🏆 Education
@@ -274,6 +382,8 @@ var Ashran = new
 📗 Project Management in IT (2025)
 
 ### 🎓 BS Computer Science – COMSATS University (2017)
+
+
 
 ---
 
@@ -285,4 +395,5 @@ var Ashran = new
 </div>
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=00bfbf&height=120&section=footer"/>
+
 
