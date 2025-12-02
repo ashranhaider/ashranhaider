@@ -49,35 +49,35 @@ var Ashran = new
 <div align="center">
 <table style="border-spacing: 10px;">
 <tr>
-<td align="center" width="100">
-<img src="https://skillicons.dev/icons?i=dotnet" width="65"/>
-<br><strong>.NET Core</strong>
+<td align="center" width="110">
+<img src="https://skillicons.dev/icons?i=dotnet" width="60"/>
+<br><strong>.NET / .NET Core</strong>
 <br><sub>⭐⭐⭐⭐⭐</sub>
 </td>
-<td align="center" width="100">
-<img src="https://skillicons.dev/icons?i=cs" width="65"/>
+<td align="center" width="110">
+<img src="https://skillicons.dev/icons?i=cs" width="60"/>
 <br><strong>C#</strong>
 <br><sub>⭐⭐⭐⭐⭐</sub>
 </td>
-<td align="center" width="100">
-<img src="https://skillicons.dev/icons?i=azure" width="50" />
+<td align="center" width="110">
+<img src="https://skillicons.dev/icons?i=azure" width="60"/>
 <br><strong>Azure</strong>
-<br><sub>⭐⭐⭐⭐</sub>
+<br><sub>⭐⭐⭐⭐⭐</sub>
 </td>
-<td align="center" width="100">
-<img src="https://skillicons.dev/icons?i=aws" width="65"/>
+<td align="center" width="110">
+<img src="https://skillicons.dev/icons?i=aws" width="60"/>
 <br><strong>AWS</strong>
-<br><sub>⭐⭐⭐</sub>
+<br><sub>⭐⭐⭐⭐⭐</sub>
 </td>
-<td align="center" width="100">
-<img src="https://skillicons.dev/icons?i=docker" width="65"/>
+<td align="center" width="110">
+<img src="https://skillicons.dev/icons?i=docker" width="60"/>
 <br><strong>Docker</strong>
-<br><sub>⭐⭐⭐⭐</sub>
+<br><sub>⭐⭐⭐⭐⭐</sub>
 </td>
-<td align="center" width="100">
-<img src="https://skillicons.dev/icons?i=kubernetes" width="65"/>
+<td align="center" width="110">
+<img src="https://skillicons.dev/icons?i=kubernetes" width="60"/>
 <br><strong>Kubernetes</strong>
-<br><sub>⭐⭐⭐</sub>
+<br><sub>⭐⭐⭐⭐⭐</sub>
 </td>
 </tr>
 </table>
@@ -87,35 +87,42 @@ var Ashran = new
 
 ### 💻 Frontend Development
 <div align="center">
-<table style="border-spacing: 8px;">
+<table style="border-spacing: 10px;">
 <tr>
-<td align="center" width="90">
+<td align="center" width="100">
 <img src="https://skillicons.dev/icons?i=react" width="55"/>
 <br><sub><b>React</b></sub>
+<br><sub>⭐⭐⭐⭐⭐</sub>
 </td>
-<td align="center" width="90">
+<td align="center" width="100">
 <img src="https://skillicons.dev/icons?i=ts" width="55"/>
 <br><sub><b>TypeScript</b></sub>
+<br><sub>⭐⭐⭐⭐⭐</sub>
 </td>
-<td align="center" width="90">
+<td align="center" width="100">
 <img src="https://skillicons.dev/icons?i=angular" width="55"/>
 <br><sub><b>Angular</b></sub>
+<br><sub>⭐⭐⭐⭐⭐</sub>
 </td>
-<td align="center" width="90">
+<td align="center" width="100">
 <img src="https://skillicons.dev/icons?i=javascript" width="55"/>
-<br><sub><b>JavaScript (ES6+)</b></sub>
+<br><sub><b>JavaScript</b></sub>
+<br><sub>⭐⭐⭐⭐⭐</sub>
 </td>
-<td align="center" width="90">
+<td align="center" width="100">
 <img src="https://skillicons.dev/icons?i=html" width="55"/>
 <br><sub><b>HTML5</b></sub>
+<br><sub>⭐⭐⭐⭐⭐</sub>
 </td>
-<td align="center" width="90">
+<td align="center" width="100">
 <img src="https://skillicons.dev/icons?i=css" width="55"/>
 <br><sub><b>CSS3</b></sub>
+<br><sub>⭐⭐⭐⭐⭐</sub>
 </td>
-<td align="center" width="90">
+<td align="center" width="100">
 <img src="https://skillicons.dev/icons?i=bootstrap" width="55"/>
 <br><sub><b>Bootstrap</b></sub>
+<br><sub>⭐⭐⭐⭐⭐</sub>
 </td>
 </tr>
 </table>
@@ -125,35 +132,32 @@ var Ashran = new
 
 ### 🗄️ Databases & Storage
 <div align="center">
-<table style="border-spacing: 8px;">
+<table style="border-spacing: 10px;">
 <tr>
-<td align="center" width="100">
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/microsoftsqlserver/microsoftsqlserver-plain.svg" width="50" />
+<td align="center" width="110">
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/microsoftsqlserver/microsoftsqlserver-plain.svg" width="50"/>
 <br><sub><b>SQL Server</b></sub>
+<br><sub>⭐⭐⭐⭐⭐</sub>
 </td>
-<td align="center" width="100">
+<td align="center" width="110">
 <img src="https://skillicons.dev/icons?i=mysql" width="50"/>
 <br><sub><b>MySQL</b></sub>
+<br><sub>⭐⭐⭐⭐⭐</sub>
 </td>
-<td align="center" width="100">
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/oracle/oracle-original.svg" width="50" />
+<td align="center" width="110">
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/oracle/oracle-original.svg" width="50"/>
 <br><sub><b>Oracle</b></sub>
+<br><sub>⭐⭐⭐⭐⭐</sub>
 </td>
-<td align="center" width="100">
+<td align="center" width="110">
 <img src="https://skillicons.dev/icons?i=mongodb" width="50"/>
 <br><sub><b>MongoDB</b></sub>
+<br><sub>⭐⭐⭐⭐⭐</sub>
 </td>
-<td align="center" width="100">
+<td align="center" width="110">
 <img src="https://skillicons.dev/icons?i=redis" width="50"/>
 <br><sub><b>Redis</b></sub>
-</td>
-<td align="center" width="100">
-<img src="https://skillicons.dev/icons?i=azure" width="50"/>
-<br><sub><b>Azure Storage</b></sub>
-</td>
-<td align="center" width="100">
-<img src="https://skillicons.dev/icons?i=aws" width="50"/>
-<br><sub><b>AWS S3</b></sub>
+<br><sub>⭐⭐⭐⭐⭐</sub>
 </td>
 </tr>
 </table>
@@ -161,33 +165,39 @@ var Ashran = new
 
 ---
 
-### ⚙️ DevOps, CI/CD & Cloud Infrastructure
+### ⚙️ Cloud, DevOps & CI/CD
 <div align="center">
-<table style="border-spacing: 8px;">
+<table style="border-spacing: 10px;">
 <tr>
-<td align="center" width="90">
+<td align="center" width="110">
 <img src="https://skillicons.dev/icons?i=githubactions" width="55"/>
 <br><sub><b>GitHub Actions</b></sub>
+<br><sub>⭐⭐⭐⭐⭐</sub>
 </td>
-<td align="center" width="90">
-<img src="https://skillicons.dev/icons?i=azure" width="50" />
+<td align="center" width="110">
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/azuredevops/azuredevops-plain.svg" width="55"/>
 <br><sub><b>Azure DevOps</b></sub>
+<br><sub>⭐⭐⭐⭐⭐</sub>
 </td>
-<td align="center" width="90">
+<td align="center" width="110">
 <img src="https://skillicons.dev/icons?i=linux" width="55"/>
 <br><sub><b>Linux</b></sub>
+<br><sub>⭐⭐⭐⭐⭐</sub>
 </td>
-<td align="center" width="90">
+<td align="center" width="110">
 <img src="https://skillicons.dev/icons?i=bash" width="55"/>
-<br><sub><b>Bash Scripting</b></sub>
+<br><sub><b>Bash</b></sub>
+<br><sub>⭐⭐⭐⭐⭐</sub>
 </td>
-<td align="center" width="90">
+<td align="center" width="110">
 <img src="https://skillicons.dev/icons?i=nginx" width="55"/>
 <br><sub><b>Nginx</b></sub>
+<br><sub>⭐⭐⭐⭐⭐</sub>
 </td>
-<td align="center" width="90">
+<td align="center" width="110">
 <img src="https://skillicons.dev/icons?i=git" width="55"/>
 <br><sub><b>Git</b></sub>
+<br><sub>⭐⭐⭐⭐⭐</sub>
 </td>
 </tr>
 </table>
@@ -197,23 +207,27 @@ var Ashran = new
 
 ### 🧪 Testing & Quality Engineering
 <div align="center">
-<table style="border-spacing: 8px;">
+<table style="border-spacing: 10px;">
 <tr>
-<td align="center" width="100">
+<td align="center" width="110">
 <img src="https://skillicons.dev/icons?i=dotnet" width="55"/>
 <br><sub><b>xUnit</b></sub>
+<br><sub>⭐⭐⭐⭐⭐</sub>
 </td>
-<td align="center" width="100">
+<td align="center" width="110">
 <img src="https://skillicons.dev/icons?i=dotnet" width="55"/>
 <br><sub><b>Moq</b></sub>
+<br><sub>⭐⭐⭐⭐⭐</sub>
 </td>
-<td align="center" width="100">
+<td align="center" width="110">
 <img src="https://skillicons.dev/icons?i=jest" width="55"/>
 <br><sub><b>Jest</b></sub>
+<br><sub>⭐⭐⭐⭐⭐</sub>
 </td>
-<td align="center" width="100">
+<td align="center" width="110">
 <img src="https://skillicons.dev/icons?i=vitest" width="55"/>
 <br><sub><b>Vitest</b></sub>
+<br><sub>⭐⭐⭐⭐⭐</sub>
 </td>
 </tr>
 </table>
@@ -221,53 +235,36 @@ var Ashran = new
 
 ---
 
-### 🤖 AI & Productivity Tools
+### 👨‍💻 IDEs & Development Environment
 <div align="center">
-<table style="border-spacing: 8px;">
+<table style="border-spacing: 10px;">
 <tr>
-<td align="center" width="100">
-<img src="https://upload.wikimedia.org/wikipedia/commons/0/04/ChatGPT_logo.svg" width="55"/>
-<br><sub><b>ChatGPT</b></sub>
-</td>
-<td align="center" width="100">
-<img src="https://skillicons.dev/icons?i=github" width="55"/>
-<br><sub><b>GitHub Copilot</b></sub>
-</td>
-<td align="center" width="100">
-<img src="https://skillicons.dev/icons?i=postman" width="55"/>
-<br><sub><b>Postman</b></sub>
-</td>
-</tr>
-</table>
-</div>
-
----
-
-### 💻 IDEs & Development Environment
-<div align="center">
-<table style="border-spacing: 8px;">
-<tr>
-<td align="center" width="90">
+<td align="center" width="110">
 <img src="https://skillicons.dev/icons?i=visualstudio" width="55"/>
 <br><sub><b>Visual Studio</b></sub>
+<br><sub>⭐⭐⭐⭐⭐</sub>
 </td>
-<td align="center" width="90">
+<td align="center" width="110">
 <img src="https://skillicons.dev/icons?i=vscode" width="55"/>
 <br><sub><b>VS Code</b></sub>
+<br><sub>⭐⭐⭐⭐⭐</sub>
 </td>
-<td align="center" width="90">
+<td align="center" width="110">
+<img src="https://resources.jetbrains.com/storage/products/company/brand/logos/Rider_icon.svg" width="55"/>
+<br><sub><b>JetBrains Rider</b></sub>
+<br><sub>⭐⭐⭐⭐⭐</sub>
+</td>
+<td align="center" width="110">
 <img src="https://skillicons.dev/icons?i=webstorm" width="55"/>
 <br><sub><b>WebStorm</b></sub>
-</td>
-<td align="center" width="90">
-<img src="https://resources.jetbrains.com/storage/products/company/brand/logos/Rider_icon.svg" width="50" />
-<br><sub><b>Rider</b></sub>
+<br><sub>⭐⭐⭐⭐⭐</sub>
 </td>
 </tr>
 </table>
 </div>
 
 </div>
+
 
 
 ## 🏆 Education
@@ -288,3 +285,4 @@ var Ashran = new
 </div>
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=00bfbf&height=120&section=footer"/>
+
